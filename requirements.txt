@@ -1,0 +1,7 @@
+aiohttp
+aiofiles
+tqdm
+pandas
+openpyxl
+python-dotenv
+tenacity
